@@ -282,12 +282,3 @@ bun test tests/transaction.test.ts
 - Bunビルトインのテストランナーを使用
 - ユニットテストでビジネスロジックを網羅
 
----
-
-## ライセンス
-
-ISC
-
-## Author
-
-silmin <silmin4@pm.me>
